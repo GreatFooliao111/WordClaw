@@ -211,7 +211,8 @@ the Free Software Foundation; either version 2 of the License, or
 
 ## 🙏 Credits
 
-- **Core Developer:** [Your Name/Organization]
+- **Core Developer:** حسین وطن‌دوست - Hossein Vatandoust
+- **insta:** @h.vatan.doust
 - **Inspired by:** OpenClaw Architecture, WordPress Core, Elementor API.
 - **Contributors:** See the [Contributors Graph](https://github.com/yourusername/wp-agent-core/graphs/contributors).
 
