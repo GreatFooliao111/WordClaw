@@ -1,0 +1,462 @@
+# WP Agent Core - Translation Template
+# Copyright (C) 2024 WP Agent Core Team
+# This file is distributed under the same license as the WP Agent Core package.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Agent Core 1.0.0\n"
+"Report-Msgid-Bugs-To: https://example.com/support\n"
+"POT-Creation-Date: 2024-01-01 00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2024-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+#: wp-agent-core.php
+msgid "WP Agent Core"
+msgstr ""
+
+#: wp-agent-core.php
+msgid "AI Agent"
+msgstr ""
+
+#: wp-agent-core.php
+msgid "Settings"
+msgstr ""
+
+#: wp-agent-core.php
+msgid "Chat"
+msgstr ""
+
+#: wp-agent-core.php
+msgid "Logs & Memory"
+msgstr ""
+
+#: includes/runtime/class-runtime.php
+msgid "API key not configured"
+msgstr ""
+
+#: includes/runtime/class-runtime.php
+msgid "Permission denied or validation failed"
+msgstr ""
+
+#: includes/runtime/class-runtime.php
+msgid "This action requires approval. Enable auto mode or confirm manually."
+msgstr ""
+
+#: includes/runtime/class-runtime.php
+msgid "Tool \"%s\" not found"
+msgstr ""
+
+#: includes/skills/class-content-skill.php
+msgid "Content management: create, edit, delete, and optimize posts, pages, categories, tags, metadata, and SEO fields"
+msgstr ""
+
+#: includes/skills/class-content-skill.php
+msgid "Post \"%s\" created successfully"
+msgstr ""
+
+#: includes/skills/class-content-skill.php
+msgid "Post not found"
+msgstr ""
+
+#: includes/skills/class-content-skill.php
+msgid "Post updated successfully"
+msgstr ""
+
+#: includes/skills/class-content-skill.php
+msgid "Failed to delete post"
+msgstr ""
+
+#: includes/skills/class-content-skill.php
+msgid "Post deleted successfully"
+msgstr ""
+
+#: includes/skills/class-content-skill.php
+msgid "Consider adjusting title length to 30-60 characters for better SEO"
+msgstr ""
+
+#: includes/skills/class-content-skill.php
+msgid "Consider expanding content to at least 300 words"
+msgstr ""
+
+#: includes/skills/class-content-skill.php
+msgid "Add focus keyword \"%s\" to the title"
+msgstr ""
+
+#: includes/skills/class-content-skill.php
+msgid "Add focus keyword \"%s\" to the content"
+msgstr ""
+
+#: includes/skills/class-content-skill.php
+msgid "Use shorter paragraphs and more subheadings"
+msgstr ""
+
+#: includes/skills/class-elementor-skill.php
+msgid "Elementor management: create and edit templates, widgets, sections, and styles using Elementor-compatible JSON structures"
+msgstr ""
+
+#: includes/skills/class-elementor-skill.php
+msgid "Elementor plugin is not active"
+msgstr ""
+
+#: includes/skills/class-elementor-skill.php
+msgid "Elementor template \"%s\" created successfully"
+msgstr ""
+
+#: includes/skills/class-elementor-skill.php
+msgid "Page not found"
+msgstr ""
+
+#: includes/skills/class-elementor-skill.php
+msgid "Elementor page updated successfully"
+msgstr ""
+
+#: includes/skills/class-elementor-skill.php
+msgid "Section \"%s\" added successfully"
+msgstr ""
+
+#: includes/skills/class-elementor-skill.php
+msgid "Hero Section Title"
+msgstr ""
+
+#: includes/skills/class-elementor-skill.php
+msgid "Call to Action"
+msgstr ""
+
+#: includes/skills/class-elementor-skill.php
+msgid "Great product!"
+msgstr ""
+
+#: includes/skills/class-elementor-skill.php
+msgid "Happy Customer"
+msgstr ""
+
+#: includes/skills/class-elementor-skill.php
+msgid "%s (Copy)"
+msgstr ""
+
+#: includes/skills/class-elementor-skill.php
+msgid "Page duplicated successfully"
+msgstr ""
+
+#: includes/skills/class-settings-skill.php
+msgid "Site settings management: handle Customizer settings, menus, widgets, and general site options"
+msgstr ""
+
+#: includes/skills/class-settings-skill.php
+msgid "Invalid email address"
+msgstr ""
+
+#: includes/skills/class-settings-skill.php
+msgid "Settings updated: %s"
+msgstr ""
+
+#: includes/skills/class-settings-skill.php
+msgid "Menu \"%s\" created successfully"
+msgstr ""
+
+#: includes/skills/class-settings-skill.php
+msgid "Menu updated successfully"
+msgstr ""
+
+#: includes/skills/class-settings-skill.php
+msgid "Invalid action"
+msgstr ""
+
+#: includes/skills/class-settings-skill.php
+msgid "Sidebar not found"
+msgstr ""
+
+#: includes/skills/class-settings-skill.php
+msgid "Widget added successfully"
+msgstr ""
+
+#: includes/skills/class-settings-skill.php
+msgid "Widget updated successfully"
+msgstr ""
+
+#: includes/skills/class-settings-skill.php
+msgid "Widget removed successfully"
+msgstr ""
+
+#: includes/skills/class-settings-skill.php
+msgid "Insufficient permissions"
+msgstr ""
+
+#: includes/skills/class-settings-skill.php
+msgid "Plugin \"%s\" installed successfully"
+msgstr ""
+
+#: includes/skills/class-settings-skill.php
+msgid "Plugin activated"
+msgstr ""
+
+#: includes/skills/class-settings-skill.php
+msgid "Plugin deactivated"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "WP Agent Core Settings"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "AI Configuration"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "API Key"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Enter your AI provider API key. It will be encrypted before storage."
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "AI Provider"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Select your preferred AI provider."
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Auto Mode"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Enable automatic execution without approval"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "When enabled, the agent will execute high-risk operations automatically. Use with caution."
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Admin Language"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "English"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "中文 (Chinese)"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "فارسی (Persian)"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Conversation Language"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Language the agent uses when responding to you."
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Save Settings"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Quick Start Guide"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Enter your AI API key above"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Select your preferred provider"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Click \"Save Settings\" to test the connection"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Navigate to \"Chat\" to start interacting with the agent"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Available Skills"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Content Management"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Create, edit, and optimize posts and pages"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Elementor Integration"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Build and edit pages with Elementor"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Site Settings"
+msgstr ""
+
+#: templates/admin-settings.php
+msgid "Manage menus, widgets, and general settings"
+msgstr ""
+
+#: templates/admin-chat.php
+msgid "WP Agent Core - Chat"
+msgstr ""
+
+#: templates/admin-chat.php
+msgid "Hello! I'm your WP Agent Core assistant. How can I help you today?"
+msgstr ""
+
+#: templates/admin-chat.php
+msgid "Type your message... (e.g., \"Create a new blog post about WordPress tips\")"
+msgstr ""
+
+#: templates/admin-chat.php
+msgid "Send"
+msgstr ""
+
+#: templates/admin-chat.php
+msgid "Try these examples:"
+msgstr ""
+
+#: templates/admin-chat.php
+msgid "Create a new blog post about AI trends"
+msgstr ""
+
+#: templates/admin-chat.php
+msgid "Create a blog post"
+msgstr ""
+
+#: templates/admin-chat.php
+msgid "Show me my recent posts"
+msgstr ""
+
+#: templates/admin-chat.php
+msgid "Show recent posts"
+msgstr ""
+
+#: templates/admin-chat.php
+msgid "What is my site status?"
+msgstr ""
+
+#: templates/admin-chat.php
+msgid "Site status"
+msgstr ""
+
+#: templates/admin-chat.php
+msgid "Optimize my latest post for SEO"
+msgstr ""
+
+#: templates/admin-chat.php
+msgid "SEO optimization"
+msgstr ""
+
+#: templates/admin-logs.php
+msgid "WP Agent Core - Logs & Memory"
+msgstr ""
+
+#: templates/admin-logs.php
+msgid "Total Conversations"
+msgstr ""
+
+#: templates/admin-logs.php
+msgid "Changes Logged"
+msgstr ""
+
+#: templates/admin-logs.php
+msgid "Tasks Executed"
+msgstr ""
+
+#: templates/admin-logs.php
+msgid "Memory"
+msgstr ""
+
+#: templates/admin-logs.php
+msgid "Change Log"
+msgstr ""
+
+#: templates/admin-logs.php
+msgid "Task Queue"
+msgstr ""
+
+#: templates/admin-logs.php
+msgid "Recent Memory Entries"
+msgstr ""
+
+#: templates/admin-logs.php
+msgid "Time"
+msgstr ""
+
+#: templates/admin-logs.php
+msgid "Session"
+msgstr ""
+
+#: templates/admin-logs.php
+msgid "Role"
+msgstr ""
+
+#: templates/admin-logs.php
+msgid "Content"
+msgstr ""
+
+#: templates/admin-logs.php
+msgid "Action"
+msgstr ""
+
+#: templates/admin-logs.php
+msgid "Type"
+msgstr ""
+
+#: templates/admin-logs.php
+msgid "Object ID"
+msgstr ""
+
+#: templates/admin-logs.php
+msgid "Scheduled"
+msgstr ""
+
+#: templates/admin-logs.php
+msgid "Status"
+msgstr ""
+
+#: templates/admin-logs.php
+msgid "Result"
+msgstr ""
+
+#: assets/js/admin.js
+msgid "Sending..."
+msgstr ""
+
+#: assets/js/admin.js
+msgid "Error occurred"
+msgstr ""
+
+#: assets/js/admin.js
+msgid "Success"
+msgstr ""
+
+#: wp-agent-core.php
+msgid "Unauthorized"
+msgstr ""
+
+#: wp-agent-core.php
+msgid "Message cannot be empty"
+msgstr ""
+
+#: wp-agent-core.php
+msgid "Settings saved successfully"
+msgstr ""
+
+#: wp-agent-core.php
+msgid "Settings saved but connection test failed"
+msgstr ""

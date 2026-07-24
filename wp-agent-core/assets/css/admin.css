@@ -1,0 +1,286 @@
+/**
+ * WP Agent Core - Admin Styles
+ */
+
+/* General Layout */
+.wp-agent-core-settings,
+.wp-agent-chat-page,
+.wp-agent-logs-page {
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+.wp-agent-card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.wp-agent-card h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* RTL Support for Persian */
+body.rtl .wp-agent-card {
+    text-align: right;
+}
+
+body.rtl .form-table th {
+    text-align: right;
+}
+
+/* Chat Interface */
+.wp-agent-chat-container {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.wp-agent-chat-messages {
+    height: 500px;
+    overflow-y: auto;
+    padding: 20px;
+    background: #f9f9f9;
+}
+
+.wp-agent-message {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.wp-agent-message.user {
+    align-items: flex-end;
+}
+
+.wp-agent-message.assistant,
+.wp-agent-message.system {
+    align-items: flex-start;
+}
+
+.wp-agent-message-content {
+    max-width: 70%;
+    padding: 12px 16px;
+    border-radius: 12px;
+    line-height: 1.5;
+}
+
+.wp-agent-message.user .wp-agent-message-content {
+    background: #0073aa;
+    color: #fff;
+    border-bottom-right-radius: 4px;
+}
+
+.wp-agent-message.assistant .wp-agent-message-content {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-bottom-left-radius: 4px;
+}
+
+.wp-agent-message.system .wp-agent-message-content {
+    background: #e8f4fc;
+    border: 1px solid #b3d7ff;
+    color: #005a87;
+}
+
+.wp-agent-chat-input {
+    padding: 20px;
+    background: #fff;
+    border-top: 1px solid #eee;
+}
+
+#wp-agent-chat-form {
+    display: flex;
+    gap: 10px;
+}
+
+#wp-agent-message-input {
+    flex: 1;
+    resize: vertical;
+    min-height: 80px;
+}
+
+body.rtl #wp-agent-chat-form {
+    flex-direction: row-reverse;
+}
+
+/* Suggestion Chips */
+.wp-agent-suggestions {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+}
+
+.wp-agent-suggestion-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.wp-agent-chip {
+    background: #f0f0f1;
+    border: 1px solid #c3c4c7;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 13px;
+}
+
+.wp-agent-chip:hover {
+    background: #0073aa;
+    color: #fff;
+    border-color: #0073aa;
+}
+
+body.rtl .wp-agent-suggestion-chips {
+    direction: rtl;
+}
+
+/* Stats Grid */
+.wp-agent-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.wp-agent-stat-card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 20px;
+    text-align: center;
+}
+
+.wp-agent-stat-number {
+    font-size: 32px;
+    font-weight: bold;
+    color: #0073aa;
+    margin: 10px 0 0;
+}
+
+/* Tabs */
+.wp-agent-tabs {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 0;
+    border-bottom: 1px solid #c3c4c7;
+}
+
+.wp-agent-tab {
+    padding: 10px 20px;
+    background: #f6f7f7;
+    border: 1px solid #c3c4c7;
+    border-bottom: none;
+    border-radius: 4px 4px 0 0;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.wp-agent-tab.active {
+    background: #fff;
+    border-bottom: 1px solid #fff;
+    margin-bottom: -1px;
+}
+
+.wp-agent-tab-content {
+    display: none;
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-top: none;
+    padding: 20px;
+}
+
+.wp-agent-tab-content.active {
+    display: block;
+}
+
+/* Badges */
+.wp-agent-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.wp-agent-badge.role-user {
+    background: #e3f2fd;
+    color: #1565c0;
+}
+
+.wp-agent-badge.role-assistant {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.wp-agent-badge.role-system {
+    background: #fff3e0;
+    color: #ef6c00;
+}
+
+.wp-agent-badge.status-pending {
+    background: #fff3e0;
+    color: #ef6c00;
+}
+
+.wp-agent-badge.status-running {
+    background: #e3f2fd;
+    color: #1565c0;
+}
+
+.wp-agent-badge.status-done {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.wp-agent-badge.status-failed {
+    background: #ffebee;
+    color: #c62828;
+}
+
+/* Loading State */
+.wp-agent-loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #0073aa;
+    border-radius: 50%;
+    animation: wp-agent-spin 1s linear infinite;
+}
+
+@keyframes wp-agent-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Responsive */
+@media screen and (max-width: 782px) {
+    .wp-agent-chat-messages {
+        height: 400px;
+    }
+    
+    .wp-agent-message-content {
+        max-width: 85%;
+    }
+    
+    .wp-agent-stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .wp-agent-tabs {
+        flex-wrap: wrap;
+    }
+}
